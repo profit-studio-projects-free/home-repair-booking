@@ -25,9 +25,9 @@ export default function Hero({ businessName, onBook, onServices }: Props) {
             </span>
 
             <h1 className="heading-xl mt-5 text-balance">
-              Fast, reliable home repairs{' '}
+              Reliable home repairs,{' '}
               <span className="relative inline-block">
-                <span className="relative z-10 text-navy-900">you can book online.</span>
+                <span className="relative z-10 text-navy-900">done right.</span>
                 <span className="absolute inset-x-0 bottom-1 h-3 bg-ember-200/80 -z-0 rounded-sm" />
               </span>
             </h1>
